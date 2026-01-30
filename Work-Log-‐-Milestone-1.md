@@ -13,4 +13,7 @@
 * Initialized wiki on repository
 
 # Riches, Parker (Deliverables 4, 5)
-
+2025.01.30, 2:30pm - 4:30pm:
+* Created lightweight data plan
+* Created team plan
+* Added deliverables to Project Report document
