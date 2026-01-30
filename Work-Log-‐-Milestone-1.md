@@ -1,5 +1,5 @@
 # Asmono, Jordan (Deliverables 2, 6, 7)
-2025.01.30, 3:30pm - 7:00pm:
+2025.01.30, 3:30pm - 6:30pm:
 * Set up README.md document template
 * Created User Stories document for submission
 * Created wiki pages for recording worklogs
