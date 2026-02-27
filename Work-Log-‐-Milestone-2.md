@@ -9,4 +9,4 @@
 * Description of the Attributes Entities, Relationships
 * Edited the GitHub Projects Kanban 
 
-# Riches, Parker
+# Riches, Parker (Deliverables 1, 6)
