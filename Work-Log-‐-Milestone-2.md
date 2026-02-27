@@ -10,3 +10,6 @@
 * Edited the GitHub Projects Kanban 
 
 # Riches, Parker (Deliverables 1, 6)
+2026.02.27 3:00pm - 7:00pm:
+* Created, reviewed and completed front-end development
+* Updated README file
