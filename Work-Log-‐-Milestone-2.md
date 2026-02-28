@@ -1,7 +1,9 @@
 # Asmono, Jordan (Deliverables 3, 5)
 2026.02.24, 3:00pm - 7:00pm:
 * Initialized Google Firebase backend
-  * This is a second bullet!
+
+2026.02.27, 6:00pm - 10:30pm:
+* Restarted the backend components using PHP
 
 # Baskaran, Marushen (Deliverables 2, 4)
 2026.02.24, 3:00pm - 7:00pm:
