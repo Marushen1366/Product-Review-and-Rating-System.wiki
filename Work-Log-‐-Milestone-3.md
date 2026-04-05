@@ -1,5 +1,5 @@
 # Asmono, Jordan 
-2026.03.7, 3:00pm - 7:00pm:
+2026.03.29, 3:00pm - 7:00pm:
 * Tested database connection in XAMPP
 * Began review submission functionality
 
@@ -8,7 +8,7 @@
 * Helped verify local setup instructions
 
 # Baskaran, Marushen
-2026.03.10, 3:00pm - 7:00pm:
+2026.04.4, 3:00pm - 7:00pm:
 * Wrote the final wiki reflection
 * Helped prepare final documentation
 * Reconnected the backend using PHP and MySQL
